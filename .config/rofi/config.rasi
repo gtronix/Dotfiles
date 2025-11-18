@@ -1,0 +1,7 @@
+configuration {
+modes: "window,run,ssh,drun,filebrowser";
+}
+
+@theme "rounded-nord-dark"
+ 
+/* Insert theme modifications after this */

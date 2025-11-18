@@ -1,0 +1,52 @@
+{
+    "layer": "top",
+    //"height": 46,
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": [],
+    "modules-right": ["custom/command","tray","battery","clock"],
+
+    "hyprland/window": {
+        "max-length": 50
+    },
+    "hyprland/workspaces": {
+      "disable-scroll": true,
+      "sort-by-name": true,
+      "show-special": true,
+      "on-click": "activate",
+      "format": " {icon} ",
+      "format-icons": {
+        //"1":"󰲠",
+        "active": ""
+      },
+    //  "persistent-workspaces": {
+    //    "*": 5
+    //  }
+    },
+    "battery": {
+        "format": "{capacity}% {icon}",
+        "format-icons": ["", "", "", "", ""]
+    },
+    "clock": {
+        "format": "⏱ {:%H:%M}",
+        "format-alt": "{:%Y-%m-%d}"
+    },
+    "tray": {
+        // "icon-size": 21,
+        "spacing": 10
+    },
+    "custom/vpn": {
+        "format": "{}",
+	"interval": 10,
+        "exec": "curl ifconfig.me"
+    },
+    "custom/logo": {
+        "format": "  ",
+        "on-click": "rofi -show drun -show-icons"
+    },
+    "custom/right": {
+        "format": "  "
+    },
+    "custom/left": {
+        "format": "  "
+    }
+}

@@ -1,0 +1,41 @@
+
+# Ignore NixOS build artifacts
+result*
+*.drv
+*.nar
+*.narinfo
+*.manifest
+
+# Ignore local configuration files
+*.local
+*.secret
+.env
+
+# Ignore Vim and Neovim backup files
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Ignore Emacs temporary files
+*~
+.#*
+
+# Ignore temporary and log files
+*.log
+*.tmp
+*.pid
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
+
+# Ignore user-specific configuration
+~/.bash_history
+~/.zsh_history
+~/.gitconfig
+
+# Ignore sensitive files
+secrets.json
+*.pem
+*.key

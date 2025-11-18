@@ -1,0 +1,11 @@
+--2025-05-06 17:03:06--  https://gitlab.com/dwt1/dotfiles/-/raw/master/.config/rofi/themes/dtos-dmenu.rasi?ref_type=heads
+Resolving gitlab.com (gitlab.com)... 2606:4700:90:0:f22e:fbec:5bed:a9b9, 172.65.251.78
+Connecting to gitlab.com (gitlab.com)|2606:4700:90:0:f22e:fbec:5bed:a9b9|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 1538 (1.5K) [text/plain]
+Saving to: ‘dtos-dmenu.rasi?ref_type=heads’
+
+dtos-dmenu.rasi?ref_type=heads      0%[                                                            ]       0  --.-KB/s               dtos-dmenu.rasi?ref_type=heads    100%[===========================================================>]   1.50K  --.-KB/s    in 0s      
+
+2025-05-06 17:03:07 (8.18 MB/s) - ‘dtos-dmenu.rasi?ref_type=heads’ saved [1538/1538]
+
